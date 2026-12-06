@@ -1,0 +1,179 @@
+/* Common CSS for Sweet Crumbs Bakery */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: rgb(243, 225, 201);
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #533323;
+}
+
+/* Header sections */
+.main-header {
+    background-color: #54372b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 10px 10px 20px;
+}
+
+.page-header {
+    background-color: #ac916d;
+    padding: 60px 15px;
+    text-align: center;
+    margin: 10px 10px 20px;
+    border-radius: 12px;
+}
+
+.page-header h1 {
+    color: #533323;
+    font-size: 35px;
+}
+
+.page-header h2,
+.page-header h3 {
+    color: #653e2b;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #76513d;
+    padding: 15px;
+    margin: 0 10px 20px;
+    display: flex;
+    justify-content: center;
+    border-radius: 12px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Home page */
+.welcome-section,
+.about-section,
+.popular-section {
+    text-align: center;
+    padding: 30px 15px;
+    margin: 0 10px 20px;
+    background-color: #c49e79;
+    border-radius: 12px;
+    color: black;
+}
+
+.welcome-section {
+    padding: 60px 15px;
+}
+
+.welcome-section h2 {
+    font-size: 220%;
+    color: black;
+}
+
+.welcome-section p {
+    font-size: 110%;
+}
+
+.popular-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.popular-card {
+    background-color: rgb(243, 225, 201);
+    padding: 20px;
+    margin: 5px;
+    flex: 1 1 200px;
+    max-width: 250px;
+    border-radius: 12px;
+}
+
+.popular-card h3 {
+    color: #54372b;
+}
+
+/* Products page */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin: 0 20px 25px;
+}
+
+.product-card {
+    background-color: rgb(181, 140, 110);
+    color: black;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    color: #75452f;
+}
+
+/* Contact page */
+.contact-container {
+    margin: 0 20px 25px;
+}
+
+.contact-card {
+    background-color: rgb(181, 140, 110);
+    color: black;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Footer */
+.footer {
+    background-color: #54372b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .page-header {
+        padding: 35px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+}
